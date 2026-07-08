@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <h1> Task API </h1>
+
+    <section class="form-section">
+        <h2>Please Log-in!</h2>
+
+        <form class="login__form" novalidate>
+            <label>User name:</label>
+            <input type="text" name="username">
+            <label>Password:</label>
+            <input type="password" name="password">
+            <input type="submit">
+        </form>
+    </section>
+
+    <section class="tasks-section">
+        <div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    
+        <h2>Your Tasks</h2>
+        <hr>
+
+        <div class="add-task-form">
+            <input type="text" id="taskInput" placeholder="Add a new task...">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div class="tasks-list"></div>
+    </section>
+
+    <footer class="app-footer">
+        <div class="app-info" id="appInfo"></div>
+    </footer>
+
+    <script src="main.js?v=1.0.2"></script>
+</body>
+</html>

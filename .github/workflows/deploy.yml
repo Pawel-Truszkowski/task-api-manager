@@ -1,0 +1,21 @@
+name: Deploy Django Application
+
+on: 
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Pull and restart
+        run: |
+          cd /root/projects/task-django-deployment
+          git pull origin main
+          docker compose up -d --build
+          docker compose exec -T web python manage.py migrate
+          docker compose exec -T web python manage.py collectstatic --noinput
