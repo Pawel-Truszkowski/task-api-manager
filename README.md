@@ -12,7 +12,7 @@ A full-stack task management application with JWT-authenticated REST API, built 
 
 The application is deployed on a VPS and reachable at:
 
-**http://srv69.mikr.us:20108/**
+**https://task-manager.cytr.us/**
 
 Test account:
 
@@ -25,7 +25,7 @@ Or fetch a JWT pair directly from the API:
 ```bash
 curl -s -X POST -H "Content-Type: application/json" \
   -d '{"username":"tester","password":"Tester1234!"}' \
-  http://srv69.mikr.us:20108/api/token/
+  https://task-manager.cytr.us/api/token/
 ```
 
 ## Overview
