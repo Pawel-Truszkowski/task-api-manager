@@ -88,7 +88,7 @@ Authenticated requests must include `Authorization: Bearer <ACCESS_TOKEN>`.
 ### Option A — Docker (recommended)
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Pawel-Truszkowski/task-api-manager.git
 cd task-manager
 cp .env.example .env   # fill in SECRET_KEY, DEBUG, ALLOWED_HOSTS
 docker compose up --build
@@ -106,6 +106,8 @@ python manage.py migrate
 python manage.py createsuperuser   # optional
 python manage.py runserver
 ```
+
+> Migration files are committed to the repo, so `migrate` alone is enough for a fresh setup. If you change `api/models.py`, generate a new migration first: `python manage.py makemigrations api`.
 
 The frontend (`frontend/index.html`) can be opened directly in a browser, or served statically:
 
